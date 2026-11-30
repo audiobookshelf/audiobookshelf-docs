@@ -116,5 +116,13 @@ export const communityApps = [
     href: 'https://verbara.app',
     tags: ['Podcasts'],
     description: 'Verbara is a podcast app for Plex, Audiobookshelf and RSS. Store your shows in one library with smart download, transcription, ad detection, metadata correction and more.'
+  },
+  {
+    name: 'TomeShelf',
+    platforms: ['Linux', 'iOS', 'iPadOS', 'macOS'],
+    href: 'https://github.com/Tuareg0xFFFF/TomeShelf-PUB-',
+    tags: ['Audiobooks', 'Podcasts'],
+    description:
+      'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   }
 ];
