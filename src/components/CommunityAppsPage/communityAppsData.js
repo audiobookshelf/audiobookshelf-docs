@@ -116,5 +116,13 @@ export const communityApps = [
     href: 'https://verbara.app',
     tags: ['Podcasts'],
     description: 'Verbara is a podcast app for Plex, Audiobookshelf and RSS. Store your shows in one library with smart download, transcription, ad detection, metadata correction and more.'
-  }
+  },
+  {
+    name: 'Audex',
+    platforms: ['Android', 'wearOS'],
+    href: 'https://kymonic.com/audex/',
+    tags: ['Audiobooks'],
+    description:
+      'A third-party Android client, paid after a 30 day trial. Stream or download audiobooks with chapters, speed control and a sleep timer, listen in Android Auto, on Wear OS and on Android TV, and keep your place across devices.',
+  },
 ];
