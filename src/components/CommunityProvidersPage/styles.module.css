@@ -5,6 +5,8 @@
 }
 
 .providerCard {
+  box-sizing: border-box;
+  width: 100%;
   padding: 1rem 1.1rem;
   border: 1px solid var(--ifm-color-emphasis-300);
   border-radius: 0.75rem;
@@ -37,6 +39,7 @@
 }
 
 .hostedPanel {
+  box-sizing: border-box;
   width: 100%;
   max-height: 50vh;
   overflow: auto;
@@ -81,6 +84,8 @@
 
 .endpointTable {
   width: 100%;
+  min-width: 100%;
+  table-layout: fixed;
   border-collapse: collapse;
   margin-bottom: 0;
 }
@@ -94,12 +99,12 @@
 
 .endpointTable th:first-child,
 .endpointTable td:first-child {
-  width: 2.5rem;
+  width: 2rem;
 }
 
 .endpointTable th:nth-child(2),
 .endpointTable td:nth-child(2) {
-  width: 12rem;
+  width: clamp(8rem, 24%, 14rem);
 }
 
 .endpointTable tbody tr + tr {
@@ -108,4 +113,16 @@
 
 .url {
   overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .endpointTable th:nth-child(2),
+  .endpointTable td:nth-child(2) {
+    width: 6rem;
+  }
+
+  .endpointTable th,
+  .endpointTable td {
+    padding: 0.3rem 0.35rem;
+  }
 }
