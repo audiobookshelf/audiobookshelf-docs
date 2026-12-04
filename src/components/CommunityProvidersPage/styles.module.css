@@ -1,0 +1,110 @@
+.providerList {
+  display: grid;
+  gap: 0.85rem;
+  margin: 1rem 0 2rem;
+}
+
+.providerCard {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 0.75rem;
+  background: var(--ifm-background-surface-color);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 4%);
+}
+
+.providerHeader {
+  display: block;
+}
+
+.providerName {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.providerNotes {
+  margin: 0.5rem 0 0;
+}
+
+.hostedDetails summary {
+  color: var(--ifm-color-primary);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hostedDetails {
+  margin-top: 0.75rem;
+}
+
+.hostedPanel {
+  width: 100%;
+  max-height: 50vh;
+  overflow: auto;
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 0.5rem;
+  border-left: 3px solid var(--ifm-color-primary-lightest);
+  background: var(--ifm-background-surface-color);
+  white-space: normal;
+}
+
+.hostedProvider + .hostedProvider {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.hostedProvider h4 {
+  margin-bottom: 0.5rem;
+}
+
+.hostedMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.hostedMeta div {
+  min-width: 8rem;
+}
+
+.hostedMeta dt {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.hostedMeta dd {
+  margin: 0;
+}
+
+.endpointTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0;
+}
+
+.endpointTable th,
+.endpointTable td {
+  padding: 0.35rem 0.55rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.endpointTable th:first-child,
+.endpointTable td:first-child {
+  width: 2.5rem;
+}
+
+.endpointTable th:nth-child(2),
+.endpointTable td:nth-child(2) {
+  width: 12rem;
+}
+
+.endpointTable tbody tr + tr {
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.url {
+  overflow-wrap: anywhere;
+}

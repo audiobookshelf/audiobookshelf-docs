@@ -4,6 +4,8 @@ title: Metadata Providers
 sidebar_position: 3
 ---
 
+import CommunityProvidersPage from '@site/src/components/CommunityProvidersPage';
+
 Custom book metadata providers can be added to your Audiobookshelf server through the `Item Metadata Tools` in the server settings.
 To add a custom provider you will need the address of the provider (a URL if a public community provider or the IP and port if you're running the custom provider yourself).
 If an authorization token is needed you will also add that here.
@@ -27,32 +29,10 @@ Please refer to the provider documentation for information about how to set up t
 
 Issues with these providers should be brought up to the provider author and not in the main ABS repositories.
 
-If you have made a custom provider and want to share, you can [open a PR for this file](https://github.com/audiobookshelf/audiobookshelf-docs/blob/master/docs/documentation/community/community-providers.md) to add your information to the table.
+If you have made a custom provider and want to share, you can [open a PR](https://github.com/audiobookshelf/audiobookshelf-docs/blob/master/src/components/CommunityProvidersPage/communityProvidersData.js) to add your information. Add a project to `communityProviders` in the data file; the page layout is maintained separately.
 
-| Provider         | Repository                                         | Notes                                                                                                                                                     |
-| ---------------- | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| abs-tract        | https://github.com/ahobsonsayers/abs-tract         | Provides Goodreads and Kindle metadata                                                                                                                    |
-| lubimyczytac-abs | https://github.com/lakafior/lubimyczytac-abs       | Provides Lubimyczytac (biggest Polish site about books) metadata                                                                                          |
-| audioteka-abs    | https://github.com/lakafior/audioteka-abs          | Provides Audioteka (supports Polish and Czech language) metadata                                                                                          |
-| abs-agg          | https://github.com/vito0912/abs-agg                | Provides metadata from: ARD Audiothek, Audioteka, Big Finish, BookBeat, Goodreads, Graphic Audio, Hardcover, LibriVox, Storytel, Die drei ???, Soundbooth |
-| abs-storytel     | https://github.com/Revisor01/abs-storytel-provider | Provides Storytel metadata                                                                                                                                |
-| abs-opds         | https://github.com/DeXP/abs-opds                   | OPDS books catalog (biggest Russian: Flibusta, inxp-web) Note: does not provide syncing reading progress                                                  |
-| abs-audioknihi   | https://github.com/DeXP/abs-audioknihi             | Provides AudioKnihi metadata - AI generated covers and descriptions in Belarussian language                                                               |
-| Abs-Ximalaya     | https://github.com/shanyan-wcx/Abs-Ximalaya        | Provides Ximalaya (喜马拉雅) metadata                                                                                                                     |
-| abs-ranobedb     | https://github.com/kennethsible/abs-ranobedb       | Provides RanobeDB metadata for Japanese light novels                                                                            |
-| abs-czech-metadata  | https://github.com/stecik/audiobookshelf_czech_metadata      | Provides Czech metadata from many sources (Audiolibrix, Audioteka and more)                                                     ||
-| abs-metadata-podium | https://github.com/lkiesow/abs-metadata-podium  | Provides metadata and cover images from Podium Entertainment                                                                                              |
-| audiosilo-meta | https://github.com/kodestar/audiosilo-meta | Provides metadata from AudioSilo Meta, an open source community audiobook database (CC0) with narrators, series and chapters as first-class data. The provider endpoint is built into its API server (`metaserve`), which can be self-hosted |
+Some community members also host public endpoints for these providers. Expand **Community-hosted options** beneath a provider to view its addresses, authentication, contact, and setup notes. These endpoints are not hosted by the Audiobookshelf team or the provider authors. Please direct endpoint issues to the host, not the provider or Audiobookshelf repositories.
 
-## Community hosted providers
+If you host a provider and want to share it, add a `hostedOptions` array to that provider's entry in the [same data file](https://github.com/audiobookshelf/audiobookshelf-docs/blob/master/src/components/CommunityProvidersPage/communityProvidersData.js). Each object represents one host and includes its contact, auth, notes, and labeled endpoints. Add another endpoint to the same object for the same host, or add another object for a different host.
 
-These providers are hosted by community members so you can easily add them to your ABS server without running additional software.
-These are not hosted by the ABS team or authors of the providers, so issues should not be opened with the provider or ABS repositories.
-
-If you host a custom provider and want to share, you can [open a PR for this file](https://github.com/audiobookshelf/audiobookshelf-docs/blob/master/docs/documentation/community/community-providers.md) to add your information to the table.
-
-| Provider | Address                                                                                                                                                                                                                                                                                                                                                                                                                              | Auth | Contact                                           | Notes                                                                                                                                         |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---- | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| abs-agg  | https://provider.vito0912.de/ardaudiothek<br/>https://provider.vito0912.de/audioteka/lang:pl<br/>https://provider.vito0912.de/bigfinish<br/>https://provider.vito0912.de/bookbeat/market:austria<br/>https://provider.vito0912.de/goodreads<br/>https://provider.vito0912.de/graphicaudio<br/>https://provider.vito0912.de/hardcover<br/>https://provider.vito0912.de/librivox<br/>https://provider.vito0912.de/storytel/language:en | abs  | Vito0912 on [GitHub](https://github.com/Vito0912) | Each provider has different<br/>optional parameters.<br/>See full [documentation](https://github.com/Vito0912/abs-agg/blob/main/Providers.md) |
-| abs-audioknihi-by | http://abs-audioknihi-by.dexp.in | none | DeXP on [GitHub](https://github.com/DeXP) | Please set up your own instance if you can, traffic is highly limited |
-| AudioSilo Meta | https://meta.audiosilo.app/abs | none | KodeStar on [GitHub](https://github.com/KodeStar) | Open source community audiobook database (CC0). Setup guide: [meta.audiosilo.app/audiobookshelf](https://meta.audiosilo.app/audiobookshelf) |
+<CommunityProvidersPage />
