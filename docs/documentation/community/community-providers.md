@@ -25,14 +25,12 @@ The following projects are not maintained by the Audiobookshelf team nor did any
 :::
 
 These custom metadata providers have been made by the community and are not maintained as part of the core project.
+Some community members also host public endpoints for these providers, and this information can be found by expanding the **Community-hosted options** under each provider.
 Please refer to the provider documentation for information about how to set up the provider and the authorization value.
 
-Issues with these providers should be brought up to the provider author and not in the main ABS repositories.
+Issues with metadata providers should be brought up to the provider author and not in the main ABS repositories.
+Issues with a hosted provider should be brought up to the person hosting the provider.
 
-If you have made a custom provider and want to share, you can [open a PR](https://github.com/audiobookshelf/audiobookshelf-docs/blob/master/src/components/CommunityProvidersPage/communityProvidersData.js) to add your information. Add a project to `communityProviders` in the data file; the page layout is maintained separately.
-
-Some community members also host public endpoints for these providers. Expand **Community-hosted options** beneath a provider to view its addresses, authentication, contact, and setup notes. These endpoints are not hosted by the Audiobookshelf team or the provider authors. Please direct endpoint issues to the host, not the provider or Audiobookshelf repositories.
-
-If you host a provider and want to share it, add a `hostedOptions` array to that provider's entry in the [same data file](https://github.com/audiobookshelf/audiobookshelf-docs/blob/master/src/components/CommunityProvidersPage/communityProvidersData.js). Each object represents one host and includes its contact, auth, notes, and labeled endpoints. Add another endpoint to the same object for the same host, or add another object for a different host.
+If you have created or host a custom provider and want to share, you can [open a PR](https://github.com/audiobookshelf/audiobookshelf-docs/blob/master/src/components/CommunityProvidersPage/communityProvidersData.js) to add your information.
 
 <CommunityProvidersPage />
