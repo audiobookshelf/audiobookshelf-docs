@@ -220,4 +220,12 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+    {
+    name: 'Mär',
+    platforms: ['iOS', 'iPadOS'],
+    href: 'https://maer.fm',
+    tags: ['Audiobooks', 'Podcasts'],
+    description:
+      'One native player for Audiobookshelf, Jellyfin, Navidrome and Subsonic servers, with chapters, progress sync, offline downloads, CarPlay, widgets and Siri. Also plays podcasts from RSS, internet radio and free catalogs. Open source (GPL-3.0).',
+  },
 ];
