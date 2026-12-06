@@ -220,4 +220,12 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'SpokenShelf',
+    auth: {oidc: {redirectUri: 'spokenshelf://oauth'}},
+    platforms: ['iOS', 'watchOS'],
+    href: 'https://github.com/mikeacjones/SpokenShelf',
+    tags: ['Audiobooks'],
+    description: 'A bare-bones, no-frills native audiobook player for iPhone, Apple Watch, and CarPlay built to be fast, responsive, and keep a minimal footprint. Caches your library locally for instant startup, downloads books automatically for offline listening, syncs progress back to Audiobookshelf, and ships with zero third-party SDKs or tracking. Open source (MIT).',
+  },
 ];
