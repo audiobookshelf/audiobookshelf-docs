@@ -220,4 +220,11 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'Wristory',
+    platforms: ['wearOS'],
+    href: 'https://getwristory.com',
+    tags: ['Audiobooks', 'Podcasts'],
+    description: 'A standalone Wear OS client for streaming and downloading your audiobooks and podcasts on your wrist, with progress sync, chapters, a sleep timer and a Continue Listening tile.',
+    },
 ];
