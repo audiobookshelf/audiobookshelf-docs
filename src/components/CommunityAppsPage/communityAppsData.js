@@ -220,4 +220,11 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'OPDS Reader',
+    platforms: ['Android'],
+    href: 'https://github.com/Grimsel1/opds-reader',
+    tags: ['Audiobooks'],
+    description: 'An independent, free, ad-free Android ebook and audiobook reader with Audiobookshelf and WebDAV integration, chapter navigation, playback speed controls, bookmarks, a sleep timer, background playback, and the ability to link audiobooks with ebook text.',
+  },
 ];
