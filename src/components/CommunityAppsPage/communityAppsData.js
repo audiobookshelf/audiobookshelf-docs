@@ -223,7 +223,7 @@ export const communityApps = [
   {
     name: 'OPDS Reader',
     platforms: ['Android'],
-    href: 'https://github.com/Grimsel1/opds-reader',
+    href: 'https://play.google.com/store/apps/details?id=ru.grimsel.opdsreader.play',
     tags: ['Audiobooks'],
     description: 'An independent, free, ad-free Android ebook and audiobook reader with Audiobookshelf and WebDAV integration, chapter navigation, playback speed controls, bookmarks, a sleep timer, background playback, and the ability to link audiobooks with ebook text.',
   },
