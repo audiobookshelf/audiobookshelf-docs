@@ -220,4 +220,11 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'ShelfMind',
+    platforms: ['iOS'],
+    href: 'https://shelfmind.moinsen.dev/en/',
+    tags: ['Audiobooks'],
+    description: 'Independent iPhone player for Audiobookshelf. Listen for free. An optional one-time purchase adds AI recaps and character questions based on the transcript up to your listening position.',
+  },
 ];
