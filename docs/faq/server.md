@@ -83,7 +83,7 @@ Deleting the container deletes everything that was within the _container_, so if
 Data is stored externally using mounts (in red).
 Each mount consists of two parts, the path on your computer (in green) and the path within the Docker container (in blue).
 Both parts are separated by a colon.
-![Docker mount points](/pages/faq/docker_mounts.png)
+![Docker mount points](/pages/faq/docker_mounts.jpg)
 
 The path on the computer can be anywhere the user running Docker has permissions to access.
 You can also have as many of these mounts as you want, so if you want multiple audiobook folders, you can just add more (see [Library Creation Guide](https://www.audiobookshelf.org/guides/library_creation)).

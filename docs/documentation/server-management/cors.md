@@ -21,7 +21,7 @@ You need to add the origin of the tool you want to use. So if a tool is hosted a
 
 #### Example
 
-![CORS Example](/pages/server-management/CORS.png)
+![CORS Example](/pages/server-management/CORS.jpg)
 
 :::note
 
@@ -33,9 +33,9 @@ This protection needs to be disabled for most browsers manually. Below you will 
 
 1. Open Chrome and go to the page of the tool you want to use.
 2. Click on the settings icon located left of the address bar and open the site settings.
-![Chrome settings icon](/pages/server-management/chrome-site-settings.png)
+![Chrome settings icon](/pages/server-management/chrome-site-settings.jpg)
 3. Under the "Insecure content" section, select "Allow" to enable mixed content.
-![Mixed content settings](/pages/server-management/chrome-allow-insecure.png)
+![Mixed content settings](/pages/server-management/chrome-allow-insecure.jpg)
 
 Do only enable this setting for trusted sites, as it can expose you to security risks.
 

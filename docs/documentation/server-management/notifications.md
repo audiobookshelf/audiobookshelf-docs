@@ -9,7 +9,7 @@ sidebar_position: 1.6
 
 You will need to have an instance of the **Apprise API** running, or another API endpoint that can handle the same requests.
 
-![Notification Settings Page](/pages/server-management/notifications.png)
+![Notification Settings Page](/pages/server-management/notifications.jpg)
 
 ## Apprise Configuration
 
