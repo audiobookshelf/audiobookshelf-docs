@@ -5,13 +5,13 @@ title: API Keys
 sidebar_position: 1.2
 ---
 
-API Keys in Audiobookshelf provide a secure way to authenticate scripts and automation tools. They are part of the new JWT authentication system introduced in version [2.26.0](https://github.com/advplyr/audiobookshelf/releases/tag/v2.26.0) and offer a more secure alternative to the previous token-based authentication.
+API Keys in Audiobookshelf provide a secure way to authenticate scripts and automation tools. They are part of the new JWT authentication system introduced in version [2.26.0](https://github.com/audiobookshelf/audiobookshelf/releases/tag/v2.26.0) and offer a more secure alternative to the previous token-based authentication.
 
 :::note
 API Keys are designed for server-to-server communication and automation scripts. For third-party apps, use the standard JWT authentication flow instead.
 :::
 
-For more information about the new authentication system, see the [GitHub discussion](https://github.com/advplyr/audiobookshelf/discussions/4460).
+For more information about the new authentication system, see the [GitHub discussion](https://github.com/audiobookshelf/audiobookshelf/discussions/4460).
 
 ## What are API Keys?
 

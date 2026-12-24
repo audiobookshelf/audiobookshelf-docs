@@ -14,7 +14,7 @@ If an authorization token is needed you will also add that here.
 
 ## Creating a custom provider
 
-The request and response format that ABS expects for the API is defined in [this OpenAPI spec](https://github.com/advplyr/audiobookshelf/blob/master/custom-metadata-provider-specification.yaml).
+The request and response format that ABS expects for the API is defined in [this OpenAPI spec](https://github.com/audiobookshelf/audiobookshelf/blob/master/custom-metadata-provider-specification.yaml).
 
 ## Community providers
 
