@@ -10,11 +10,11 @@ This page aims to answer common general questions.
 ## Where can I get help?
 
 1. Join the community on [Discord](https://discord.gg/HQgCbd6E75).
-2. Go to the [Github repo](https://github.com/advplyr/audiobookshelf) and at the top left of the page you can search for your issue.
+2. Go to the [Github repo](https://github.com/audiobookshelf/audiobookshelf) and at the top left of the page you can search for your issue.
 
 ## I have a feature request. How should I bring this up?
 
-First, check the GitHub issues. There are two repositories, one for the [server and web client](https://github.com/advplyr/audiobookshelf), and one for [the apps](https://github.com/advplyr/audiobookshelf-app).
+First, check the GitHub issues. There are two repositories, one for the [server and web client](https://github.com/audiobookshelf/audiobookshelf), and one for [the apps](https://github.com/advplyr/audiobookshelf-app).
 You may need to try a few different search terms because someone else may have used different words to explain what they wanted.
 
 If your feature request already exists, you can react with the "thumbs up" reaction to the top comment.
@@ -33,7 +33,7 @@ Please take a look at [the Contributing section](/docs/contributing/general). If
 
 ## Why is the server located under advplyr's account and not the Audiobookshelf organization?
 
-The project was originally started as a passion project by [advplyr](https://github.com/advplyr), who is still the main maintainer and contributor. The Audiobookshelf organization was created later. The [server](https://github.com/advplyr/audiobookshelf) and [app](https://github.com/advplyr/audiobookshelf-app) repositories will eventually be moved to be under the GitHub organization, it just has not happened yet.
+The project was originally started as a passion project by [advplyr](https://github.com/advplyr), who is still the main maintainer and contributor. The Audiobookshelf organization was created later. The [server](https://github.com/audiobookshelf/audiobookshelf) and [app](https://github.com/advplyr/audiobookshelf-app) repositories will eventually be moved to be under the GitHub organization, it just has not happened yet.
 
 ## When do updates happen? Is the project dead?
 

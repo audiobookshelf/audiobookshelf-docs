@@ -15,7 +15,7 @@ export default function ReverseProxyInfo() {
           Using a subfolder is supported with no additional changes but the
           path must be <code>/audiobookshelf</code> (this is not changeable).
           See{" "}
-          <a href="https://github.com/advplyr/audiobookshelf/discussions/3535">
+          <a href="https://github.com/audiobookshelf/audiobookshelf/discussions/3535">
             discussion
           </a>
         </li>
