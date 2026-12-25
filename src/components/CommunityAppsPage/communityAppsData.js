@@ -220,4 +220,12 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'Cabs',
+    auth: {oidc: {redirectUri: 'cabs://oauth'}},
+    platforms: ['iOS'],
+    href: 'https://mosattler.github.io/cabs/',
+    tags: ['Audiobooks', 'Podcasts'],
+    description: 'New books and podcast episodes land in an inbox. Add the ones you want to your queue and archive the rest. The queue plays from top to bottom, with books and podcasts in one list. Shows you never miss can go straight to the queue. Free and open source.',
+  },
 ];
