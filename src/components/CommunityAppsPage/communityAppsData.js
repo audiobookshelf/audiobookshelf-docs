@@ -220,4 +220,15 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'Whirr',
+    auth: {
+      oidc: {redirectUri: 'whirr://oauth'},
+      apiKey: true,
+    },
+    platforms: ['iOS', 'iPadOS', 'watchOS'],
+    href: 'https://whirrapp.uk',
+    tags: ['Audiobooks', 'Podcasts', 'Ebooks'],
+    description: 'A native Swift client for iPhone, iPad and Apple Watch, with everything you\'d expect from other clients plus RSS podcast following without a server, on-device ad skipping, and podcast management across RSS and your Audiobookshelf server. Completely free and open source.',
+  },
 ];
