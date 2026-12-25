@@ -220,4 +220,11 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'Yomu',
+    platforms: ['Android'],
+    href: 'https://github.com/adxptived/yomu',
+    tags: ['Audiobooks', 'Podcasts', 'Ebooks'],
+    description: 'A free, open-source (Apache-2.0) Android reader and audiobook player with Audiobookshelf streaming, offline downloads, and two-way progress sync, plus EPUB/PDF/manga reading, ReplayGain, silence skip, and adaptive rewind.',
+  },
 ];
