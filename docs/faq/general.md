@@ -33,7 +33,7 @@ Please take a look at [the Contributing section](/docs/contributing/general). If
 
 ## Why is the server located under advplyr's account and not the Audiobookshelf organization?
 
-The project was originally started as a passion project by [advplyr](https://github.com/advplyr), who is still the main maintainer and contributor. The Audiobookshelf organization was created later. The [server](https://github.com/audiobookshelf/audiobookshelf) and [app](https://github.com/advplyr/audiobookshelf-app) repositories will eventually be moved to be under the GitHub organization, it just has not happened yet.
+As part of the v3 release, the server repository was moved from it's original location under [advplyr](https://github.com/advplyr)'s account to the [Audiobookshelf organization](https://github.com/audiobookshelf). The mobile app repository has not yet moved under the orginazation.
 
 ## When do updates happen? Is the project dead?
 
@@ -42,5 +42,3 @@ No, the project is not dead. Daily commits are made between the server, web clie
 A new server version is generally released every month, but there is no formal release cycle or day of the month the release happens. Releases happen when they are ready.
 
 New builds of the [beta app](/docs/faq/app-beta) are released approximately every 3 months.
-
-The web client is currently [going through a much needed rewrite and migration](https://github.com/audiobookshelf/audiobookshelf-client-react) away from the Vue 2 framework, which has been EOL since 2023.
