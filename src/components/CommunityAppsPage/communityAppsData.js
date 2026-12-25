@@ -220,4 +220,12 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'Audex',
+    platforms: ['Android', 'wearOS'],
+    href: 'https://kymonic.com/audex/',
+    tags: ['Audiobooks'],
+    description:
+      'A third-party Android client, paid after a 30 day trial. Stream or download audiobooks with chapters, speed control and a sleep timer, listen in Android Auto, on Wear OS and on Android TV, and keep your place across devices.',
+  },
 ];
