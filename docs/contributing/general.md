@@ -9,7 +9,7 @@ This section describes how to help contribute to Audiobookshelf. There are sever
 
 There are many ways to contribute. Some ideas are included here:
 
-- Code contributions: Code contributions are welcome! If you are a first time contributor, please try to make smaller PRs first before tackling big changes or adding new features. This makes it easier for us to review and for you to get more familiar with the project. We do our best to review PRs, but as this is a hobby project for a small team doing this in our free time, it can take a while to provide feedback or accept a PR.
+- Code contributions: Code contributions are welcome! If you are a first time contributor, please try to make smaller PRs first before tackling big changes or adding new features. Review the [code contributing guidelines](https://audiobookshelf.org/docs/contributing/code-contributions). These guidelines are being updated and will be finalized in January 2027, so please check to see if they have changed before opening a new PR.
 - Design ideas: Visual mockups are a great way to provide more ideas on how to implement specific features.
 - Documentation updates: If you notice a problem with the website documentation, please open a PR to help keep it up to date and improve it. This documentation is target for Audiobookshelf, and is not intended to provide guides for how to use other tools. For example, reverse proxy configuration is helpful to add, but users should read the documentation for the relevant reverse proxy instead of having us maintain an install guide (which can easily get out of date).
 - Review help: Testing PRs to verify they perform as described helps to signal that a PR is ready for review by a project member.
