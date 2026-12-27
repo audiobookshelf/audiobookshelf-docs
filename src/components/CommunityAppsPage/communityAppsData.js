@@ -220,4 +220,11 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'abstand',
+    platforms: ['iOS', 'iPadOS', 'watchOS', 'Android'],
+    href: 'https://github.com/1letzgo/abstand',
+    tags: ['Audiobooks', 'Podcasts', 'Ebooks'],
+    description: 'A free, open source native client for iPhone, iPad and Android that shows an audiobook library and a podcast library side by side. Offline downloads, progress sync, an EPUB and PDF reader, CarPlay, Android Auto and basic server management.',
+  },
 ];
