@@ -220,4 +220,11 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'Gleeman',
+    platforms: ['iOS'],
+    href: 'https://gleemanapp.com/audiobookshelf-on-iphone/',
+    tags: ['Audiobooks'],
+    description: 'An iPhone audiobook player for highlighting what you hear. Download books from your Audiobookshelf server, keep your place in step both ways, and send marked passages back as bookmarks. Includes read along and CarPlay. The app is free; connecting to a server needs a one-time purchase.',
+  },
 ];
