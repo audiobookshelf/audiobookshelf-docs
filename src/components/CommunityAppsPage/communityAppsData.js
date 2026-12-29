@@ -220,4 +220,11 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'Yarn',
+    platforms: ['Android', 'iOS', 'iPadOS', 'macOS', 'Windows'],
+    href: 'https://samrusselltech.net/apps/shelfie/',
+    tags: ['Audiobooks'],
+    description: 'A paid audiobook player for Android, iPhone, iPad, Mac and Windows. Connect your Audiobookshelf server to browse its libraries, stream or download books and sync progress and bookmarks, next to local DRM-free files and LibriVox recordings in one library. The Android app builds on Lissen.',
+  },
 ];
