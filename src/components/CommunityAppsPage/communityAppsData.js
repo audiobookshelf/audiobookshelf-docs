@@ -220,4 +220,13 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'Readync',
+    auth: {apiKey: true},
+    platforms: ['Android'],
+    href: 'https://github.com/PrithirajN/Readync',
+    tags: ['Audiobooks', 'Ebooks'],
+    description:
+      'Free, open-source Android app that sends your Audiobookshelf listening and reading progress to book trackers (Goodreads, StoryGraph, Hardcover, Fable, Pagebound and more), and keeps an audiobook and its ebook at the same place.',
+  },
 ];
