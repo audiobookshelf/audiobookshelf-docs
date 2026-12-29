@@ -220,4 +220,12 @@ export const communityApps = [
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
   },
+  {
+    name: 'CLAUDIO',
+    platforms: ['iOS', 'iPadOS', 'macOS'],
+    href: 'https://claudio-app.de/en/sources/audiobookshelf/',
+    tags: ['Audiobooks', 'Podcasts'],
+    description:
+      'A native audio player for iPhone, iPad and Mac that plays audiobooks and podcasts from your Audiobookshelf server, with progress sync, offline downloads, chapters, sleep timer and CarPlay. Browsing is free; playback from the server requires a paid plan.',
+  },
 ];
