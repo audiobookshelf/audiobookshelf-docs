@@ -24,6 +24,10 @@ A collection of tools designed to assist with Audiobookshelf-related tasks. Plea
 
 Sync your audiobook reading progress from Audiobookshelf to Hardcover automatically
 
+## [abs-to-bookhive](https://tangled.org/maybeanerd.com/abs-to-bookhive)
+
+Sync your listening progress from Audiobookshelf to [BookHive](https://bookhive.buzz). Runs automatically and on demand, with a dashboard to give you an overview. Available self-hosted via Docker, or as a hosted instance at [abs-to-bookhive.bumsco.de](https://abs-to-bookhive.bumsco.de).
+
 ## [ABS KoSync Bridge](https://github.com/cporcellijr/abs-kosync-bridge)
 
 ABS-KoSync Enhanced is a powerful synchronization engine that bridges the gap between Audiobookshelf and KOReader. It ensures your reading and listening progress is always perfectly aligned, whether you're on your e-reader or listening on the go.
