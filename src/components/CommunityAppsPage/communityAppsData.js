@@ -120,7 +120,7 @@ export const communityApps = [
   {
     name: 'absigami',
     auth: {oidc: {redirectUri: 'absigami://oauth'}},
-    platforms: ['Linux'],
+    platforms: ['Linux', 'Android'],
     href: 'https://gitlab.com/13werwolf13/absigami',
     tags: ['Audiobooks', 'Ebooks'],
     description: '3rd party KDE Kirigami desktop client for Audiobookshelf.',
