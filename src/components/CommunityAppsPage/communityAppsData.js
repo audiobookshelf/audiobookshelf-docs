@@ -120,7 +120,7 @@ export const communityApps = [
   {
     name: 'absigami',
     auth: {oidc: {redirectUri: 'absigami://oauth'}},
-    platforms: ['Linux'],
+    platforms: ['Linux', 'Android'],
     href: 'https://gitlab.com/13werwolf13/absigami',
     tags: ['Audiobooks', 'Ebooks'],
     description: '3rd party KDE Kirigami desktop client for Audiobookshelf.',
@@ -219,6 +219,14 @@ export const communityApps = [
     href: 'https://github.com/Tuareg0xFFFF/TomeShelf-PUB-',
     tags: ['Audiobooks', 'Podcasts'],
     description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
+  },
+  {
+    name: 'Voice Audiobook Player',
+    platforms: ['Android'],
+    href: 'https://voice.woitaschek.de/audiobookshelf/',
+    tags: ['Audiobooks'],
+    description:
+      'Voice brings audiobooks from your phone and your server together in one library. Stream or download server books and sync your progress and bookmarks. Free and open source.',
   },
   {
     name: 'Whirr',

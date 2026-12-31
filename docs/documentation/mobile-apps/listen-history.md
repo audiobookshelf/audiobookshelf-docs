@@ -10,7 +10,7 @@ Listen history shows the local playback events recorded by the Android app. It c
 
 Open the three-dot menu on a library item and select `History`.
 
-![History menu option](/pages/app_listen_history/history_menu.png)
+![History menu option](/pages/app_listen_history/history_menu.jpg)
 
 ## What It Shows
 
@@ -27,9 +27,9 @@ The app records the following event types: `Play`, `Pause`, `Save`, `Seek`, and 
 
 Most events appear on their own line. `Save` events are collapsed because they happen more often than the others, and the row shows how many events were grouped together.
 
-![History](/pages/app_listen_history/history.png)
+![History](/pages/app_listen_history/history.jpg)
 
 ## Jumping to previous time
 Each event row includes the book timestamp. You can tap on the timestamp to jump to that position, such as accidentally seeking to another location or chapter, or if the server syncs and overwrites the local progress.
 
-![History seek](/pages/app_listen_history/history_seek.png)
+![History seek](/pages/app_listen_history/history_seek.jpg)

@@ -18,7 +18,7 @@ You can configure how many backups to keep and a maximum size for your backups. 
 
 :::
 
-![Backups Page](/pages/server-management/backups.png)
+![Backups Page](/pages/server-management/backups.jpg)
 
 ## Restoring backups for 2.3.x and newer
 

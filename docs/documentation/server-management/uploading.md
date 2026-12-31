@@ -21,4 +21,4 @@ If you add multiple files, they will be uploaded as separate books. To upload a 
 
 Book files (non-audio) will always be grouped into a single book, even if you upload them separately. You need to add them directly to the file system or upload them one by one.
 
-![Uploading](/pages/server-management/uploading.png)
+![Uploading](/pages/server-management/uploading.jpg)

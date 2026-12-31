@@ -91,7 +91,7 @@ const config = {
             label: "Showcase",
           },
           {
-            href: "https://github.com/advplyr/audiobookshelf",
+            href: "https://github.com/audiobookshelf/audiobookshelf",
             label: "GitHub",
             position: "right",
           },

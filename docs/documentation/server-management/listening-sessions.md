@@ -13,4 +13,4 @@ The table can be filtered by specific users and sorted by each of the columns. C
 
 Listening sessions are an important part of keeping stats accurate. Stats are calculated based on listening sessions. Listening sessions should be kept and not deleted.
 
-![Listening Session Details](/pages/server-management/listening-session-details.png)
+![Listening Session Details](/pages/server-management/listening-session-details.jpg)

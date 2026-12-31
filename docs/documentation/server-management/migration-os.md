@@ -67,9 +67,9 @@ WHERE
 
 :::
 
-If you encounter issues, please review the [Windows to Docker migration discussion thread](https://github.com/advplyr/audiobookshelf/discussions/3995). Read the existing conversation before posting a new question for help.
+If you encounter issues, please review the [Windows to Docker migration discussion thread](https://github.com/audiobookshelf/audiobookshelf/discussions/3995). Read the existing conversation before posting a new question for help.
 
 ### Additional Resources
 
-- [Basic Debian to Docker migration issue](https://github.com/advplyr/audiobookshelf/issues/4436#issuecomment-3012229894)
-- [Windows to Docker migration conversation](https://github.com/advplyr/audiobookshelf/discussions/3995)
+- [Basic Debian to Docker migration issue](https://github.com/audiobookshelf/audiobookshelf/issues/4436#issuecomment-3012229894)
+- [Windows to Docker migration conversation](https://github.com/audiobookshelf/audiobookshelf/discussions/3995)

@@ -30,7 +30,7 @@ When writing a migration for the database, keep the following in mind:
 - You _must_ name your migration script according to the following convention: `[server_version]-[migration_name].js`. For example, `v2.14.0-create-users-table.js`.
   - `server_version` is the version of the server to run the migration on (usually the next server release).
   - `migration_name` is a short description of the changes that the migration makes.
-- The script exports two async functions: `up` and `down`. The `up` function contains the script that applies the changes to the database, and the `down` function contains the script to undo the changes. The `up` and `down` functions accept a single object parameter with a `context` property that contains a reference to a Sequelize [QueryInterface](https://sequelize.org/docs/v6/other-topics/query-interface/) object, and a [Logger](https://github.com/advplyr/audiobookshelf/blob/423a2129d10c6d8aaac9e8c75941fa6283889602/server/Logger.js#L4) object for logging. A typical migration script might look like this:
+- The script exports two async functions: `up` and `down`. The `up` function contains the script that applies the changes to the database, and the `down` function contains the script to undo the changes. The `up` and `down` functions accept a single object parameter with a `context` property that contains a reference to a Sequelize [QueryInterface](https://sequelize.org/docs/v6/other-topics/query-interface/) object, and a [Logger](https://github.com/audiobookshelf/audiobookshelf/blob/423a2129d10c6d8aaac9e8c75941fa6283889602/server/Logger.js#L4) object for logging. A typical migration script might look like this:
 
 ```js
 async function up({ context: { queryInterface, logger } }) {

@@ -7,7 +7,7 @@ sidebar_position: 10
 
 Please report security issues through GitHub's private vulnerability reporting process for the appropriate repository. If you cannot use GitHub, you can also contact the team by email or private message on Discord. Do not disclose vulnerabilities in public Discord channels.
 
-[Report a server vulnerability](https://github.com/advplyr/audiobookshelf/security).
+[Report a server vulnerability](https://github.com/audiobookshelf/audiobookshelf/security).
 
 [Report a mobile-app vulnerability](https://github.com/advplyr/audiobookshelf-app/security).
 
@@ -19,7 +19,7 @@ The following are not vulnerabilities on their own.
 
 ### No authentication on image retrieval
 
-By design, retrieving author and cover images from the Audiobookshelf server does not require authentication. This [greatly improves server performance](https://github.com/advplyr/audiobookshelf/discussions/3570). Images are addressed by randomly generated UUIDs.
+By design, retrieving author and cover images from the Audiobookshelf server does not require authentication. This [greatly improves server performance](https://github.com/audiobookshelf/audiobookshelf/discussions/3570). Images are addressed by randomly generated UUIDs.
 
 Audio files can be accessed without a separate authentication check while using an open session.
 

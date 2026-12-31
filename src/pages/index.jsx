@@ -90,7 +90,7 @@ export default function HomePage() {
           <div className="socials">
             <a href="https://discord.gg/HQgCbd6E75"><img src="/discord.svg" alt="Discord" /></a>
             <a href="https://hub.docker.com/r/advplyr/audiobookshelf"><img src="/docker.svg" alt="Docker" /></a>
-            <a href="https://github.com/advplyr/audiobookshelf"><img src="/github.svg" alt="GitHub" /></a>
+            <a href="https://github.com/audiobookshelf/audiobookshelf"><img src="/github.svg" alt="GitHub" /></a>
             <a href="https://play.google.com/store/apps/details?id=com.audiobookshelf.app"><img src="/GetGooglePlayStore.png" alt="Google Play" /></a>
             <a href="https://testflight.apple.com/join/wiic7QIW"><img src="/AppleAppStoreDark.svg" alt="App Store" /></a>
           </div>

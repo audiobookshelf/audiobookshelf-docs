@@ -20,7 +20,7 @@ The ABS app does not support media from other sources. To listen to media in the
 2. Select `Local Media`.
 3. Under `Select Media Type`, choose whether you are adding a folder for books or podcasts. For this example, we will be downloading books. Then tap `New Folder`.
 
-![Set up shared storage](/pages/android_app_shared_storage/als_img1.png)
+![Set up shared storage](/pages/android_app_shared_storage/als_img1.jpg)
 
 The next few steps vary by device. This example is from a Samsung Z Flip4, but other devices should follow a similar process.
 
@@ -29,7 +29,7 @@ The next few steps vary by device. This example is from a Samsung Z Flip4, but o
 3. Select `Use This Folder`.
 4. Allow Audiobookshelf to access the new folder.
 
-![Create folder](/pages/android_app_shared_storage/als_img2.png)
+![Create folder](/pages/android_app_shared_storage/als_img2.jpg)
 
 ## Download a Book
 
@@ -38,7 +38,7 @@ The next few steps vary by device. This example is from a Samsung Z Flip4, but o
 3. You can select `Internal App Storage` if you want, but the files will be stored in the app's default storage location.
 4. Press `OK` to confirm the download.
 
-![Download book](/pages/android_app_shared_storage/als_img3.png)
+![Download book](/pages/android_app_shared_storage/als_img3.jpg)
 
 ## Finished
 
@@ -46,4 +46,4 @@ When the download is complete, a new icon appears at the top of the app showing 
 
 Once the download finishes, the green button changes from `Stream` to `Play`.
 
-![Finished view](/pages/android_app_shared_storage/als_img4.png)
+![Finished view](/pages/android_app_shared_storage/als_img4.jpg)
