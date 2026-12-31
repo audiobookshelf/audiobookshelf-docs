@@ -44,6 +44,10 @@ A calibre plugin to synchronize metadata from Audiobookshelf to calibre.
 
 A cross-platform command-line client for managing a library from the terminal or a script: bulk metadata edits, collections, playlists, chapters, covers, uploads and backups. Every command maps to a single API endpoint and emits JSON on stdout, so it composes with other tools and automation. Ships as a self-contained binary for Linux, macOS and Windows with no runtime dependency.
 
+## [VoxCarrel](https://github.com/gemglobalventures/voxcarrel)
+
+A native Mac library manager for audiobooks, ebooks and comics. It imports from your Audiobookshelf server (files, details, covers, started and finished status, bookmarks and progress) without changing anything on the server, and keeps a `metadata.json` beside each audiobook so its folders can be used as an Audiobookshelf library. Free and open source (AGPL-3.0), macOS 15 or later. An independent, third-party app.
+
 ## OPDS
 
 _[OPDS for ABS](https://github.com/Vito0912/abs-opds)_ by [Finn Dittmar](https://github.com/Vito0912)\
