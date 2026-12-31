@@ -218,7 +218,7 @@ export const communityApps = [
     platforms: ['Linux', 'iOS', 'iPadOS', 'macOS'],
     href: 'https://github.com/Tuareg0xFFFF/TomeShelf-PUB-',
     tags: ['Audiobooks', 'Podcasts'],
-    description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on Linux.',
+    description: 'An advanced native client for iPhone, iPad, Mac and Linux. On Linux, a desktop app and a terminal app with cover images share one background service. Offline downloads, podcast discovery, sleep timer and progress sync. Free on all platforms. On Apple devices, downloads and the Offline Library are an optional one-time purchase.',
   },
   {
     name: 'Voice Audiobook Player',
