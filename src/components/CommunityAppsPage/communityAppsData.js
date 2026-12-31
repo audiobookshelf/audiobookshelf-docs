@@ -228,4 +228,12 @@ export const communityApps = [
     description:
       'Voice brings audiobooks from your phone and your server together in one library. Stream or download server books and sync your progress and bookmarks. Free and open source.',
   },
+  {
+    name: 'Cabs',
+    auth: {oidc: {redirectUri: 'cabs://oauth'}},
+    platforms: ['iOS'],
+    href: 'https://mosattler.github.io/cabs/',
+    tags: ['Audiobooks', 'Podcasts'],
+    description: 'New books and podcast episodes land in an inbox. Add the ones you want to your queue and archive the rest. The queue plays from top to bottom, with books and podcasts in one list. Shows you never miss can go straight to the queue. Free and open source.',
+  },
 ];
