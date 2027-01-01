@@ -228,4 +228,11 @@ export const communityApps = [
     description:
       'Voice brings audiobooks from your phone and your server together in one library. Stream or download server books and sync your progress and bookmarks. Free and open source.',
   },
+  {
+    name: 'Yomu',
+    platforms: ['Android'],
+    href: 'https://github.com/adxptived/yomu',
+    tags: ['Audiobooks', 'Podcasts', 'Ebooks'],
+    description: 'A free, open-source (Apache-2.0) Android reader and audiobook player with Audiobookshelf streaming, offline downloads, and two-way progress sync, plus EPUB/PDF/manga reading, ReplayGain, silence skip, and adaptive rewind.',
+  },
 ];
