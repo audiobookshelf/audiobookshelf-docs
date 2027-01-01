@@ -228,4 +228,15 @@ export const communityApps = [
     description:
       'Voice brings audiobooks from your phone and your server together in one library. Stream or download server books and sync your progress and bookmarks. Free and open source.',
   },
+  {
+    name: 'Whirr',
+    auth: {
+      oidc: {redirectUri: 'whirr://oauth'},
+      apiKey: true,
+    },
+    platforms: ['iOS', 'iPadOS', 'watchOS'],
+    href: 'https://whirrapp.uk',
+    tags: ['Audiobooks', 'Podcasts', 'Ebooks'],
+    description: 'A native Swift client for iPhone, iPad and Apple Watch, with everything you\'d expect from other clients plus RSS podcast following without a server, on-device ad skipping, and podcast management across RSS and your Audiobookshelf server. Completely free and open source.',
+  },
 ];
