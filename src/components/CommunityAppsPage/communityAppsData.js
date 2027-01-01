@@ -228,4 +228,11 @@ export const communityApps = [
     description:
       'Voice brings audiobooks from your phone and your server together in one library. Stream or download server books and sync your progress and bookmarks. Free and open source.',
   },
+  {
+    name: 'Gleeman',
+    platforms: ['iOS'],
+    href: 'https://gleemanapp.com/audiobookshelf-on-iphone/',
+    tags: ['Audiobooks'],
+    description: 'An iPhone audiobook player for highlighting what you hear. Download books from your Audiobookshelf server, keep your place in step both ways, and send marked passages back as bookmarks. Includes read along and CarPlay. The app is free; connecting to a server needs a one-time purchase.',
+  },
 ];
