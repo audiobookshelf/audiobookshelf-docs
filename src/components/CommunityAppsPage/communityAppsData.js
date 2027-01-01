@@ -228,4 +228,12 @@ export const communityApps = [
     description:
       'Voice brings audiobooks from your phone and your server together in one library. Stream or download server books and sync your progress and bookmarks. Free and open source.',
   },
+  {
+    name: 'Audex',
+    platforms: ['Android', 'wearOS'],
+    href: 'https://kymonic.com/audex/',
+    tags: ['Audiobooks'],
+    description:
+      'A third-party Android client, paid after a 30 day trial. Stream or download audiobooks with chapters, speed control and a sleep timer, listen in Android Auto, on Wear OS and on Android TV, and keep your place across devices.',
+  },
 ];
