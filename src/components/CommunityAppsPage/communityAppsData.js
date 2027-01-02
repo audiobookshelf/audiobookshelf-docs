@@ -228,4 +228,12 @@ export const communityApps = [
     description:
       'Voice brings audiobooks from your phone and your server together in one library. Stream or download server books and sync your progress and bookmarks. Free and open source.',
   },
+  {
+    name: 'Polka (Полка)',
+    platforms: ['Android'],
+    href: 'https://github.com/Lu-ko-s/polka',
+    tags: ['Audiobooks', 'Ebooks'],
+    description:
+      'Listen to MP3 audiobooks and read EPUB and FB2 books as plain text. Choose which formats to keep offline. Progress is saved on the device. Available in English and Russian.',
+  },
 ];
